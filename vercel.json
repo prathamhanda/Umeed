@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "cd frontend && npm install && npm run build && cp -r ../vr-classroom dist/vr-classroom && cp -r ../vr-barbershop dist/vr-barbershop",
+  "outputDirectory": "frontend/dist",
+  "rewrites": [
+    { "source": "/api/tts", "destination": "/api/tts" },
+    { "source": "/api/tts/(.*)", "destination": "/api/tts" },
+    { "source": "/vr-classroom", "destination": "/vr-classroom/index.html" },
+    { "source": "/vr-classroom/", "destination": "/vr-classroom/index.html" },
+    { "source": "/vr-barbershop", "destination": "/vr-barbershop/index.html" },
+    { "source": "/vr-barbershop/", "destination": "/vr-barbershop/index.html" },
+    {
+      "source": "/((?!api/|vr-classroom/|vr-barbershop/|assets/|favicon\\.svg).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

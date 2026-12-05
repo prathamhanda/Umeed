@@ -1,4 +1,4 @@
-import { Cake, School, Stethoscope, Bus, Trees, ShoppingCart, Plane, Scissors, type LucideIcon } from "lucide-react";
+import { Cake, School, Stethoscope, Bus, Trees, ShoppingCart, Scissors, type LucideIcon } from "lucide-react";
 
 /** Scenario-specific icons so story/VR tiles read as distinct places, not one generic template. */
 export const SCENARIO_ICON: Record<string, LucideIcon> = {
@@ -9,5 +9,4 @@ export const SCENARIO_ICON: Record<string, LucideIcon> = {
   transport: Bus,
   playground: Trees,
   grocery: ShoppingCart,
-  airport: Plane,
 };
